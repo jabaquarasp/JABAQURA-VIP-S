@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jabaquara Roleplay | Loja Oficial</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #0d0d0d; color: white; line-height: 1.6; }
+        
+        header { text-align: center; padding: 40px 20px; background: linear-gradient(to bottom, #220000, #0d0d0d); }
+        .logo-principal { width: 280px; filter: drop-shadow(0 0 15px rgba(255, 0, 0, 0.4)); margin-bottom: 20px; }
+        
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        h2.section-title { text-align: center; margin: 40px 0 20px; font-size: 2.5rem; color: #ff0000; text-transform: uppercase; letter-spacing: 2px; }
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-bottom: 50px; }
+        
+        .card { background: #111; border: 1px solid #333; border-radius: 15px; padding: 20px; text-align: center; transition: 0.3s; display: flex; flex-direction: column; height: 100%; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 0 20px rgba(255, 0, 0, 0.2); }
+        
+        .card img { width: 100%; border-radius: 10px; margin-bottom: 15px; aspect-ratio: 1/1; object-fit: cover; }
+        .price { font-size: 2rem; font-weight: bold; color: #2ecc71; margin-bottom: 15px; }
+        
+        .benefits { text-align: left; list-style: none; margin-bottom: 20px; flex-grow: 1; font-size: 0.95rem; }
+        .benefits li { margin-bottom: 8px; border-bottom: 1px solid #222; padding-bottom: 5px; }
+
+        .btn-pix { background: #ff0000; color: white; border: none; padding: 15px; border-radius: 8px; font-weight: bold; cursor: pointer; text-transform: uppercase; width: 100%; transition: 0.3s; font-size: 1rem; }
+        .btn-pix:hover { background: #cc0000; box-shadow: 0 0 15px rgba(255, 0, 0, 0.5); }
+        
+        /* Cores das Bordas dos VIPs conforme seus prints */
+        .rubi { border: 2px solid #e0115f; }
+        .diamante { border: 2px solid #b9f2ff; }
+        .ouro { border: 2px solid #ffd700; }
+        .prata { border: 2px solid #c0c0c0; }
+        .bronze { border: 2px solid #cd7f32; }
+
+        footer { text-align: center; padding: 60px 20px; color: #666; border-top: 1px solid #222; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.jpg" alt="Jabaquara RP Logo" class="logo-principal">
+        <h1>LOJA OFICIAL JABAQUARA</h1>
+    </header>
+
+    <div class="container">
+        
+        <h2 class="section-title">Pacotes VIP</h2>
+        <div class="grid">
+            
+            <div class="card rubi">
+                <img src="vip_rubi.jpg" alt="VIP Rubi">
+                <h3>VIP RUBI</h3>
+                <p class="price">R$ 320,00</p>
+                <ul class="benefits">
+                    <li>💵 50.000 no Pix do jogo</li>
+                    <li>🚗 Tiggo 8 Pro</li>
+                    <li>🏎️ Porsche Conversível</li>
+                    <li>🚘 Lamborghini Urus</li>
+                    <li>🏍️ BMW S1000</li>
+                    <li>🔫 Combo 10 Revólveres + 200 munições</li>
+                    <li>📍 1 Blip de Garagem no mapa</li>
+                </ul>
+                <button class="btn-pix" onclick="copyPix()">Comprar com PIX</button>
+            </div>
+
+            <div class="card diamante">
+                <img src="vip_diamante.jpg" alt="VIP Diamante">
+                <h3>VIP DIAMANTE</h3>
+                <p class="price">R$ 150,00</p>
+                <ul class="benefits">
+                    <li>💰 R$ 20.000 no PIX do Jogo</li>
+                    <li>🔹 100 Gemas (Conc. VIP)</li>
+                    <li>🏍️ Moto Pan América</li>
+                    <li>🏎️ Porsche 911</li>
+                    <li>⚡ Prioridade na Fila</li>
+                </ul>
+                <button class="btn-pix" onclick="copyPix()">Comprar com PIX</button>
+            </div>
+
+            <div class="card ouro">
+                <img src="vip_ouro.jpg" alt="VIP Ouro">
+                <h3>VIP OURO</h3>
+                <p class="price">R$ 100,00</p>
+                <ul class="benefits">
+                    <li>🚗 +3 Slots na Garagem</li>
+                    <li>📸 Insta Verificado (30 dias)</li>
+                    <li>🎧 Spotify (30 dias)</li>
+                    <li>👕 3 Slots de Roupa (F9)</li>
+                    <li>🚘 BMW Z4</li>
+                    <li>🏍️ 1250 Edição 40 anos</li>
+                </ul>
+                <button class="btn-pix" onclick="copyPix()">Comprar com PIX</button>
+            </div>
+
+            <div class="card prata">
+                <img src="vip_prata.jpg" alt="VIP Prata">
+                <h3>VIP PRATA</h3>
+                <p class="price">R$ 95,00</p>
+                <ul class="benefits">
+                    <li>🚗 +3 Slots na Garagem</li>
+                    <li>📸 1 Verificação no Instagram</li>
+                    <li>🎧 Spotify (30 dias)</li>
+                    <li>👕 2 Slots de Roupa</li>
+                    <li>🏍️ Tiger Sport 660s</li>
+                </ul>
+                <button class="btn-pix" onclick="copyPix()">Comprar com PIX</button>
+            </div>
+
+            <div class="card bronze">
+                <img src="vip_bronze.jpg" alt="VIP Bronze">
+                <h3>VIP BRONZE</h3>
+                <p class="price">R$ 30,00</p>
+                <ul class="benefits">
+                    <li>💵 5.000 de salário a cada 1 hora</li>
+                    <li>🏍️ Titan 2025</li>
+                    <li>👕 1 Slot para salvamento de roupa</li>
+                </ul>
+                <button class="btn-pix" onclick="copyPix()">Comprar com PIX</button>
+            </div>
+        </div>
+
+        <h2 class="section-title">Extras e Serviços</h2>
+        <div class="grid">
+            
+            <div class="card">
+                <img src="dinheiro.jpg" alt="80 Mil In-game">
+                <h3>80 MIL IN-GAME</h3>
+                <p class="price">R$ 100,00</p>
+                <ul class="benefits">
+                    <li>💵 Adicione R$ 80.000 diretamente na sua conta bancária dentro do servidor.</li>
+                </ul>
+                <button class="btn-pix" onclick="copyPix()">Comprar com PIX</button>
+            </div>
+
+            <div class="card">
+                <img src="spotify.jpg" alt="Spotify Premium">
+                <h3>SPOTIFY PREMIUM</h3>
+                <div style="margin-bottom: 15px; text-align: left; font-size: 0.9rem;">
+                    <p>🟢 30 Dias: <strong style="color:#2ecc71">R$ 30,00</strong></p>
+                    <p>🔥 Até o Wipe: <strong style="color:#2ecc71">R$ 100,00</strong></p>
+                </div>
+                <ul class="benefits">
+                    <li>🎧 Ouça suas músicas favoritas sem anúncios em qualquer veículo da cidade.</li>
+                </ul>
+                <button class="btn-pix" onclick="copyPix()">Comprar com PIX</button>
+            </div>
+
+            <div class="card">
+                <img src="fueltech.jpg" alt="Fueltech FT600">
+                <h3>FUELTECH (FT600)</h3>
+                <p class="price">R$ 150,00</p>
+                <ul class="benefits">
+                    <li>🏎️ Gerenciamento completo do motor para máximo desempenho nas corridas.</li>
+                </ul>
+                <button class="btn-pix" onclick="copyPix()">Comprar com PIX</button>
+            </div>
+
+            <div class="card">
+                <img src="unban.jpg" alt="Unban">
+                <h3>REMOVER BANIMENTO</h3>
+                <p class="price">R$ 50,00</p>
+                <ul class="benefits">
+                    <li>⚠️ Solicite a remoção do seu banimento (verifique as regras com a staff).</li>
+                </ul>
+                <button class="btn-pix" onclick="copyPix()">Comprar com PIX</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Jabaquara Roleplay - Todos os direitos reservados.</p>
+        <p style="font-size: 0.7rem; margin-top: 10px;">Chave PIX: adbf2ffc-3005-4f23-9ab9-67be807d0428</p>
+    </footer>
+
+    <script>
+        function copyPix() {
+            const pixKey = "adbf2ffc-3005-4f23-9ab9-67be807d0428";
+            navigator.clipboard.writeText(pixKey).then(() => {
+                alert("✅ Chave PIX copiada com sucesso!\n\nChave: " + pixKey + "\n\nAgora vá ao seu banco e faça o pagamento. Após isso, envie o comprovante no Discord oficial.");
+            }).catch(err => {
+                console.error('Erro ao copiar: ', err);
+            });
+        }
+    </script>
+</body>
+</html>
